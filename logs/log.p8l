@@ -1,0 +1,8 @@
+0.0333    Starting game
+0.0333    level_scene init
+0.0333    switch_scene: intro
+0.6667    switch_scene: level
+0.6667    level_scene init
+1.5       starting level 1
+8         evt(player_drop_toy)
+8         evt(toy_dropped_success)
